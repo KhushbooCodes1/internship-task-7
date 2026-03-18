@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Form App</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>User Form</h2>
+
+      <form id="userForm">
+        <input type="text" id="name" placeholder="Enter Name" />
+        <small class="error" id="nameError"></small>
+
+        <input type="email" id="email" placeholder="Enter Email" />
+        <small class="error" id="emailError"></small>
+
+        <button type="submit">Submit</button>
+      </form>
+
+      <h3>Users List</h3>
+      <ul id="userList"></ul>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
